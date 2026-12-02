@@ -9,7 +9,7 @@ controllers:
           repository: louislam/uptime-kuma
           # -- image tag
           # @default -- chart.appVersion
-          tag: "2.5.12"
+          tag: "2.5.13"
           # -- image pull policy
           pullPolicy: Always
         # -- environment variables.
