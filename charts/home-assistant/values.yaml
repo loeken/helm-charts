@@ -18,7 +18,7 @@ controllers:
           repository: loeken/home-assistant
           # -- image tag
           # @default -- chart.appVersion
-          tag: "2026.11.3"
+          tag: "2026.12.0"
           # -- image pull policy
           pullPolicy: Always
         # -- environment variables.
