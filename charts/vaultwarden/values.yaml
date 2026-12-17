@@ -89,6 +89,19 @@ postgresql:
   #   storageClass:
   #   accessModes:
   #     - ReadWriteOnce
+
+# The bitnami postgresql/mariadb subcharts ship Go template expressions inside
+# their values.yaml (e.g. `prometheus.io/port: "{{ .Values.metrics.service.ports.metrics }}"`).
+# Those are meant to be evaluated by the subcharts' own tplvalues rendering in
+# their own context. bjw-s common evaluates every value string in the ROOT
+# context, where e.g. .Values.metrics does not exist -> "nil pointer evaluating
+# interface {}.service" during helm template. Exclude the subchart subtrees from
+# root evaluation; the subcharts still render their own values correctly.
+global:
+  templateEvaluation:
+    excludePaths:
+      - [postgresql]
+      - [mariadb]
 resources:
   limits:
     cpu: "0.5"
