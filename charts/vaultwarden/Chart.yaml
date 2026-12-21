@@ -4,7 +4,7 @@ annotations:
     - kind: fixed
       description: exclude bitnami subchart values from root template evaluation to fix helm template failure
 apiVersion: v2
-appVersion: 1.37.5-alpine
+appVersion: 1.38.0-alpine
 dependencies:
 - name: common
   repository: https://bjw-s-labs.github.io/helm-charts
@@ -29,4 +29,4 @@ sources:
 - https://github.com/loeken/helm-charts/tree/main/charts/vaultwarden
 - https://github.com/loeken/docker-vaultwarden/blob/main/.github/workflows/release.yml
 type: application
-version: 1.37.6-alpine
+version: 1.38.0-alpine
