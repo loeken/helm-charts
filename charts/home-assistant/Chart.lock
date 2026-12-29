@@ -1,7 +1,7 @@
 dependencies:
 - name: common
   repository: https://bjw-s-labs.github.io/helm-charts
-  version: 5.5.1
+  version: 5.5.2
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 18.12.34
@@ -11,5 +11,5 @@ dependencies:
 - name: influxdb
   repository: https://charts.bitnami.com/bitnami
   version: 7.1.20
-digest: sha256:80e259967854ac14055dea782bfda1c3456a40072eb3a6480bdd1b956ab36e26
-generated: "2026-12-28T06:26:54.656297344Z"
+digest: sha256:34fb2268cf9a795fc10df01a119d66f387e200e64baf9ee2472399c255caf4bf
+generated: "2026-12-29T06:19:28.640448417Z"

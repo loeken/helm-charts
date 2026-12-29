@@ -1,12 +1,12 @@
 dependencies:
 - name: common
   repository: https://bjw-s-labs.github.io/helm-charts
-  version: 5.5.1
+  version: 5.5.2
 - name: mariadb
   repository: https://charts.bitnami.com/bitnami
   version: 28.1.11
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
   version: 18.12.34
-digest: sha256:458e8feeddead5796a6c0ba55703d64b4d67bc1acedf04886671893c7c775446
-generated: "2026-12-28T06:27:52.881176149Z"
+digest: sha256:a341466e1972206834a5daae5281e32e1cf3670933de1a96929a8f61748cee34
+generated: "2026-12-29T06:20:32.85396238Z"
