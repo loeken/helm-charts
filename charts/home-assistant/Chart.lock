@@ -4,12 +4,12 @@ dependencies:
   version: 5.5.2
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.12.34
+  version: 19.0.0
 - name: mariadb
   repository: https://charts.bitnami.com/bitnami
   version: 28.1.12
 - name: influxdb
   repository: https://charts.bitnami.com/bitnami
   version: 7.1.20
-digest: sha256:3a992e063fd08b5ac7dc094e6c9b66818bc0daa0e597b51249edcfc305ab8eed
-generated: "2027-01-01T06:19:49.426952654Z"
+digest: sha256:74987bd00862057e488884319e6349e97949ff6a40248d976f0606d2c9f230b0
+generated: "2027-01-02T06:16:25.113217899Z"
